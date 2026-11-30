@@ -1,0 +1,6 @@
+{
+  "build": 1,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-1/Gyra.apk",
+  "notes": "Gyra pour Android (Kotlin, Jetpack Compose) — étape 1\n\n- Bluetooth et protocoles des roues (Leaperkim/Veteran/Nosfet, Begode, Kingsong, InMotion V2)\n- Tableau de bord : vitesse, batterie, tension, PWM, température, trajet, klaxon, phare\n- Bridage : limite personnelle, bridage définitif (menu caché, code atelier) avec protection\n  anti-débridage, certificat et écran Contrôle avec drapeau FR/BE et QR de vérification\n- Trajets enregistrés automatiquement, trace et courbe de vitesse\n- Compte partagé avec l'iPhone (même serveur) et classement du mois\n- Service au premier plan : roue connectée écran éteint\n- Compilation APK signée sur GitHub, publiée dans gyra-releases",
+  "date": "2026-11-30T12:30:46Z"
+}
