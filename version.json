@@ -1,7 +1,7 @@
 {
-  "build": 31,
+  "build": 32,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b31/Gyra.ipa",
-  "notes": "API : parcours partagés, petites annonces, endroits utiles, médailles des défis",
-  "date": "2026-11-30T11:48:55Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b32/Gyra.ipa",
+  "notes": "Communauté : annonces vocales du groupe, parcours partagés, défis du mois, petites annonces, endroits utiles\n\n- Voix : membre loin (> 300 m) et batterie faible annoncés dans le casque pendant une sortie\n- Parcours : publier un trajet, liste récents / plus roulés de la semaine, suivi sur la carte\n  avec progression, alerte d'écart et annonces vocales\n- Défis du mois (km, trajets, sorties de groupe, série, long trajet), médailles au classement\n- Petites annonces avec photo, vendu/trouvé, contact par message privé\n- Endroits utiles sur la carte (prises, parkings, cafés, réparateurs…), votes, itinéraire\n- Club : navigation par onglets défilants",
+  "date": "2026-11-30T11:53:34Z"
 }
