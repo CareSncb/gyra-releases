@@ -1,7 +1,7 @@
 {
-  "build": 34,
+  "build": 35,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b34/Gyra.ipa",
-  "notes": "Certificat de bridage selon le pays : drapeau et texte légal français ou belge\n\n- Pays du client mémorisé au bridage (GPS, sinon région de l'iPhone)\n- Certificat, écran Contrôle, mode guidon et badges avec le drapeau du pays\n- France : EDPM, 25 km/h par construction (Code de la route, art. R311-1)\n- Page de vérification en ligne selon le pays",
-  "date": "2026-11-30T12:12:46Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b35/Gyra.ipa",
+  "notes": "Gyra pour Android (Kotlin, Jetpack Compose) — étape 1\n\n- Bluetooth et protocoles des roues (Leaperkim/Veteran/Nosfet, Begode, Kingsong, InMotion V2)\n- Tableau de bord : vitesse, batterie, tension, PWM, température, trajet, klaxon, phare\n- Bridage : limite personnelle, bridage définitif (menu caché, code atelier) avec protection\n  anti-débridage, certificat et écran Contrôle avec drapeau FR/BE et QR de vérification\n- Trajets enregistrés automatiquement, trace et courbe de vitesse\n- Compte partagé avec l'iPhone (même serveur) et classement du mois\n- Service au premier plan : roue connectée écran éteint\n- Compilation APK signée sur GitHub, publiée dans gyra-releases",
+  "date": "2026-11-30T12:27:29Z"
 }
