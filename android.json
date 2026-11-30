@@ -1,6 +1,6 @@
 {
-  "build": 5,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-5/Gyra.apk",
-  "notes": "Android : dangers partagés, réseau anti-vol (HPKE base, compatible iPhone), carnet d’entretien, widget garage, trophées associés",
-  "date": "2026-11-30T13:24:02Z"
+  "build": 6,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-6/Gyra.apk",
+  "notes": "Android : mises à jour vérifiées au retour dans l’appli et toutes les 15 min, démarrage unique, notifications séparées",
+  "date": "2026-11-30T13:44:34Z"
 }
