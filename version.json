@@ -1,7 +1,7 @@
 {
-  "build": 37,
+  "build": 38,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b37/Gyra.ipa",
-  "notes": "Android : mises à jour vérifiées au retour dans l’appli et toutes les 15 min, démarrage unique, notifications séparées",
-  "date": "2026-11-30T13:42:41Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b38/Gyra.ipa",
+  "notes": "iPhone : suppression du bouton guidon (volume + = klaxon) ; écran Accessoires renommé",
+  "date": "2026-11-30T18:41:44Z"
 }
