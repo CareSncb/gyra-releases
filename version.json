@@ -1,7 +1,7 @@
 {
-  "build": 39,
+  "build": 40,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b39/Gyra.ipa",
-  "notes": "Usure et entretien, plan d’entretien et test du klaxon déplacés dans le menu atelier (iPhone et Android)",
-  "date": "2026-11-30T19:09:03Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b40/Gyra.ipa",
+  "notes": "Trophées : plus rien de limité à Bruxelles (explorateur, globe-trotteur, grand voyageur, tunnel partout), Gardien actif, 18 trophées corsés — iPhone et Android",
+  "date": "2026-11-30T19:23:57Z"
 }
