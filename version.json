@@ -1,7 +1,7 @@
 {
-  "build": 29,
+  "build": 30,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b29/Gyra.ipa",
-  "notes": "API : discussions (salons publics, messages privés, non-lus, modération)",
-  "date": "2026-11-30T11:37:17Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b30/Gyra.ipa",
+  "notes": "Alerte de groupe, discussions et bridage définitif réservé à l'atelier\n\n- Alerte en sortie (panne, crevaison, batterie, chute, aide) : bandeau rouge, notification et voix\n  chez les autres membres, membre en rouge sur la carte, itinéraire pour le rejoindre ;\n  position envoyée toutes les 5 s même roue éteinte ; chute et alerte panique la déclenchent\n- Discussions : salons publics, messages privés, non-lus, création de salon, modération\n- Bridage définitif seulement par l'atelier (menu caché ou assistance) : certificat, écran Contrôle\n  et protection anti-débridage ; l'utilisateur peut poser une limite personnelle sans protection\n- API : un intrus ne peut plus ouvrir un faux message privé",
+  "date": "2026-11-30T11:42:09Z"
 }
