@@ -1,6 +1,6 @@
 {
-  "build": 9,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-9/Gyra.apk",
-  "notes": "Android : profils des membres, duels, sortie en direct (rendez-vous, J’arrive), suis-moi vocal, trophée du mois, récap annuel, bornes et cafés qui rechargent, capacité batterie dans le temps",
-  "date": "2026-11-30T19:45:56Z"
+  "build": 10,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-10/Gyra.apk",
+  "notes": "Android : calibrage GPS automatique et vraie vitesse accessibles à tous (Garage), réservé à l’atelier si bridage définitif",
+  "date": "2026-11-30T19:54:29Z"
 }
