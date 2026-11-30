@@ -1,7 +1,7 @@
 {
-  "build": 33,
+  "build": 34,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b33/Gyra.ipa",
-  "notes": "Club : bouton Discussions dans l'en-tête, tous les onglets visibles ; mise à jour vérifiée toutes les 15 min",
-  "date": "2026-11-30T12:06:46Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b34/Gyra.ipa",
+  "notes": "Certificat de bridage selon le pays : drapeau et texte légal français ou belge\n\n- Pays du client mémorisé au bridage (GPS, sinon région de l'iPhone)\n- Certificat, écran Contrôle, mode guidon et badges avec le drapeau du pays\n- France : EDPM, 25 km/h par construction (Code de la route, art. R311-1)\n- Page de vérification en ligne selon le pays",
+  "date": "2026-11-30T12:12:46Z"
 }
