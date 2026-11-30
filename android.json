@@ -1,6 +1,6 @@
 {
-  "build": 11,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-11/Gyra.apk",
-  "notes": "Profils ouvrables pour tous les membres avec un compte (iPhone) ; renommer sa roue (modèle exact) sur iPhone et Android",
-  "date": "2026-11-30T20:08:49Z"
+  "build": 12,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-12/Gyra.apk",
+  "notes": "Android : clubs régionaux, albums photo des sorties, prévision d’autonomie, rejeu, sauvegarde du compte, montre (Wear OS)",
+  "date": "2026-11-30T20:53:19Z"
 }
