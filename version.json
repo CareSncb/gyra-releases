@@ -1,7 +1,7 @@
 {
-  "build": 21,
+  "build": 22,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b21/Gyra.ipa",
-  "notes": "API : comptes (nom d'utilisateur + mot de passe), profils, photos, bridage vérifiable",
-  "date": "2026-11-30T10:07:33Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b22/Gyra.ipa",
+  "notes": "API : photo de profil renvoyée en JPEG brut",
+  "date": "2026-11-30T10:08:55Z"
 }
