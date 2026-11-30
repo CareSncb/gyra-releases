@@ -1,7 +1,7 @@
 {
-  "build": 26,
+  "build": 27,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b26/Gyra.ipa",
-  "notes": "Assistance : bouton utilisable sans roue, bridage à distance mis en attente jusqu'à la connexion",
-  "date": "2026-11-30T10:41:51Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b27/Gyra.ipa",
+  "notes": "Classement avec tous les membres, carnet de santé sans débridages, capacité de batterie saisie",
+  "date": "2026-11-30T10:49:16Z"
 }
