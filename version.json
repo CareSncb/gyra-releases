@@ -1,7 +1,7 @@
 {
-  "build": 38,
+  "build": 39,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b38/Gyra.ipa",
-  "notes": "iPhone : suppression du bouton guidon (volume + = klaxon) ; écran Accessoires renommé",
-  "date": "2026-11-30T18:41:44Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b39/Gyra.ipa",
+  "notes": "Usure et entretien, plan d’entretien et test du klaxon déplacés dans le menu atelier (iPhone et Android)",
+  "date": "2026-11-30T19:09:03Z"
 }
