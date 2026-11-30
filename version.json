@@ -1,7 +1,7 @@
 {
-  "build": 42,
+  "build": 43,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b42/Gyra.ipa",
-  "notes": "iPhone : trophée du mois sur l’acteur principal (compilation)",
-  "date": "2026-11-30T19:39:31Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b43/Gyra.ipa",
+  "notes": "iPhone : calibrage GPS et vraie vitesse accessibles à tous (Garage), réservé à l’atelier si bridage définitif",
+  "date": "2026-11-30T19:49:24Z"
 }
