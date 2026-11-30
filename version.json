@@ -1,7 +1,7 @@
 {
-  "build": 24,
+  "build": 25,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b24/Gyra.ipa",
-  "notes": "Corrige la compilation (compte, menu caché) et un texte de trophée",
-  "date": "2026-11-30T10:14:57Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b25/Gyra.ipa",
+  "notes": "Assistance à distance : code client, état de la roue, boîte noire et bridage par l'atelier\n\n- Serveur : sessions par code (8 caractères, 30 min), prise par l'atelier, anti-essais\n- Échanges sur MQTT chiffrés et authentifiés de bout en bout (HPKE auth)\n- Client : demander l'assistance, voir l'atelier connecté, arrêter quand il veut\n- Menu caché : ouvrir une session, batterie, cellules, erreurs, boîte noire en courbes,\n  brider définitivement à 25 km/h, terminer",
+  "date": "2026-11-30T10:28:53Z"
 }
