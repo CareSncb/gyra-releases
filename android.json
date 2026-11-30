@@ -1,6 +1,6 @@
 {
-  "build": 3,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-3/Gyra.apk",
-  "notes": "Android étape 3 : carte, sorties, parcours, défis, annonces, endroits, assistance à distance\n\n- Carte OpenStreetMap (sans clé Google) : groupe en direct, endroits utiles, parcours suivi\n- Sorties de groupe (même MQTT que l'iPhone) : proposer, s'inscrire, annuler\n- Parcours : partager un trajet, liste récents / plus roulés, suivi avec voix et progression\n- Défis du mois et médailles envoyées au classement\n- Petites annonces avec photo ; endroits utiles avec votes et itinéraire\n- Assistance à distance côté client : code, état chiffré HPKE (auth) pour l'atelier,\n  bridage à distance ; HPKE vérifié contre pyhpke dans les deux sens",
-  "date": "2026-11-30T12:53:30Z"
+  "build": 4,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-4/Gyra.apk",
+  "notes": "Android étape 4 : parité iPhone — sécurité, boîte noire, batterie, trophées, assistance atelier, widget, NL/EN",
+  "date": "2026-11-30T13:11:23Z"
 }
