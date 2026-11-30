@@ -1,6 +1,6 @@
 {
-  "build": 6,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-6/Gyra.apk",
-  "notes": "Android : mises à jour vérifiées au retour dans l’appli et toutes les 15 min, démarrage unique, notifications séparées",
-  "date": "2026-11-30T13:44:34Z"
+  "build": 7,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-7/Gyra.apk",
+  "notes": "Usure et entretien, plan d’entretien et test du klaxon déplacés dans le menu atelier (iPhone et Android)",
+  "date": "2026-11-30T19:11:51Z"
 }
