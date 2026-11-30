@@ -1,7 +1,7 @@
 {
-  "build": 44,
+  "build": 45,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b44/Gyra.ipa",
-  "notes": "iPhone : Accessoires déplacé dans le menu atelier",
-  "date": "2026-11-30T19:59:44Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b45/Gyra.ipa",
+  "notes": "Profils ouvrables pour tous les membres avec un compte (iPhone) ; renommer sa roue (modèle exact) sur iPhone et Android",
+  "date": "2026-11-30T20:06:08Z"
 }
