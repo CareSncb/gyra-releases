@@ -1,6 +1,6 @@
 {
-  "build": 26,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-26/Gyra.apk",
-  "notes": "Territoire des clubs (hexagones gagnés en roulant, calque carte iPhone/Android, classement), bilan de l’année (iPhone/Android), début et fin des parcours partagés masqués (250 m)",
-  "date": "2026-12-01T14:18:41Z"
+  "build": 27,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-27/Gyra.apk",
+  "notes": "Android : carte principale sur Google Maps (Satellite avec noms de rues / Plan, bâtiments 3D), membres, meneur, dangers, sorties, photos, endroits, parcours et territoire",
+  "date": "2026-12-01T14:29:05Z"
 }
