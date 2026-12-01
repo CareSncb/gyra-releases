@@ -1,6 +1,6 @@
 {
-  "build": 36,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-36/Gyra.apk",
-  "notes": "Son : musique baissée seulement pendant la voix ; corrections de la relecture SwiftUI\n\n- AudioFocus (iPhone) et focus audio Android : atténuation des autres applis uniquement\n  pendant une annonce, un ami à l'intercom ou la sirène, puis volume rendu.\n- Base des trajets : mise de côté et recréation au lieu d'une base en mémoire silencieuse.\n- Écran police : luminosité rendue en quittant.\n- Liste du groupe identifiée par membre ; libellés VoiceOver.\n- Mot de passe MQTT dans le trousseau.",
-  "date": "2026-12-01T22:45:54Z"
+  "build": 37,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-37/Gyra.apk",
+  "notes": "Android : design copié de l'iPhone (fondations, barre d'onglets flottante, écran Rouler)\n\n- Theme.kt : couleurs exactes de l'iPhone, tous les rôles Material remplacés (plus de violet),\n  chiffres condensés, étiquettes à chasse fixe, panneaux en verre, boutons capsule, listes groupées,\n  interrupteur iOS, sélecteur segmenté, puces, tuiles d'icône.\n- Barre d'onglets flottante en verre avec icônes arrondies.\n- Écran Rouler et compteur repris de RideView.swift / SpeedGauge.swift.\n- Tous les textes iPhone disponibles sur Android (tools/android-strings.py).",
+  "date": "2026-12-01T23:00:07Z"
 }
