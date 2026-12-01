@@ -1,7 +1,7 @@
 {
-  "build": 72,
+  "build": 77,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b72/Gyra.ipa",
-  "notes": "Tension de la roue choisie par le propriétaire (demandée à la première connexion, modifiable dans Garage) pour un pourcentage et une autonomie justes ; correction auto aussi vers le bas ; position du groupe en temps réel (1 s en roulant, 5 s à l’arrêt) — iPhone et Android",
-  "date": "2026-12-01T17:35:57Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b77/Gyra.ipa",
+  "notes": "iPhone : expressions simplifiées (compilation sur Mac Intel : vérification de types trop lente, cos ambigu)",
+  "date": "2026-12-01T18:58:59Z"
 }
