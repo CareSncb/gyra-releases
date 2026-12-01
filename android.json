@@ -1,6 +1,6 @@
 {
-  "build": 27,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-27/Gyra.apk",
-  "notes": "Android : carte principale sur Google Maps (Satellite avec noms de rues / Plan, bâtiments 3D), membres, meneur, dangers, sorties, photos, endroits, parcours et territoire",
-  "date": "2026-12-01T14:29:05Z"
+  "build": 28,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-28/Gyra.apk",
+  "notes": "Administrateur / modérateurs : supprimer les endroits, dangers, parcours, annonces et photos des autres membres (iPhone et Android) — le droit venait d’un ancien réglage de discussion sur iPhone et manquait sur Android",
+  "date": "2026-12-01T14:33:36Z"
 }
