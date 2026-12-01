@@ -1,7 +1,7 @@
 {
-  "build": 57,
+  "build": 58,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b57/Gyra.ipa",
-  "notes": "iPhone : sélecteur de fichiers iOS classique en mode copie (télécharge d’iCloud puis remet le fichier à Gyra) à la place du sélecteur SwiftUI qui restait ouvert ; lecture tolérante GPX, KML, TCX, GeoJSON",
-  "date": "2026-12-01T08:55:04Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b58/Gyra.ipa",
+  "notes": "iPhone : fiche de chaque danger sur la carte (qui l’a signalé, date et heure, distance)",
+  "date": "2026-12-01T09:14:56Z"
 }
