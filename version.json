@@ -1,7 +1,7 @@
 {
-  "build": 65,
+  "build": 66,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b65/Gyra.ipa",
-  "notes": "Android : fond de carte OpenStreetMap (CARTO exige désormais une clé), mode sombre par inversion douce des couleurs",
-  "date": "2026-12-01T13:51:10Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b66/Gyra.ipa",
+  "notes": "Android : fond de carte Stadia « Alidade Smooth » clair/sombre en haute définition, cache 30 jours, retour automatique sur OpenStreetMap si le quota est épuisé",
+  "date": "2026-12-01T13:58:52Z"
 }
