@@ -1,7 +1,7 @@
 {
-  "build": 63,
+  "build": 65,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b63/Gyra.ipa",
-  "notes": "Android : puces de filtre sur une ligne défilante (la liste des parcours de la communauté était repoussée hors de l’écran) ; iPhone : graphique vitesse à l’échelle de la vitesse max, plus de débordement",
-  "date": "2026-12-01T13:37:40Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b65/Gyra.ipa",
+  "notes": "Android : fond de carte OpenStreetMap (CARTO exige désormais une clé), mode sombre par inversion douce des couleurs",
+  "date": "2026-12-01T13:51:10Z"
 }
