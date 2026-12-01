@@ -1,7 +1,7 @@
 {
-  "build": 54,
+  "build": 55,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b54/Gyra.ipa",
-  "notes": "iPhone : Gyra reçoit les fichiers GPX partagés depuis Komoot (Ouvrir avec / Partager), lecture de fichier coordonnée, écran d’import",
-  "date": "2026-12-01T08:23:24Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b55/Gyra.ipa",
+  "notes": "iPhone : import d’un tour Komoot par son lien de partage (Parcours et création de sortie), sans fichier GPX",
+  "date": "2026-12-01T08:37:29Z"
 }
