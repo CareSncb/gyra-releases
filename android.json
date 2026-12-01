@@ -1,6 +1,6 @@
 {
-  "build": 25,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-25/Gyra.apk",
-  "notes": "Android : fond de carte Stadia « Alidade Smooth » clair/sombre en haute définition, cache 30 jours, retour automatique sur OpenStreetMap si le quota est épuisé",
-  "date": "2026-12-01T14:00:20Z"
+  "build": 26,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-26/Gyra.apk",
+  "notes": "Territoire des clubs (hexagones gagnés en roulant, calque carte iPhone/Android, classement), bilan de l’année (iPhone/Android), début et fin des parcours partagés masqués (250 m)",
+  "date": "2026-12-01T14:18:41Z"
 }
