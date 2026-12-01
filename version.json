@@ -1,7 +1,7 @@
 {
-  "build": 59,
+  "build": 60,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b59/Gyra.ipa",
-  "notes": "iPhone : rejoindre une sortie en cours (retardataires), balade protégée par mot de passe, liste des membres du groupe sur la carte (distance, vitesse, batterie, itinéraire)",
-  "date": "2026-12-01T09:16:40Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b60/Gyra.ipa",
+  "notes": "iPhone : liste des membres sans chemin de clé sur tuple",
+  "date": "2026-12-01T09:28:02Z"
 }
