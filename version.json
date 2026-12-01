@@ -1,7 +1,7 @@
 {
-  "build": 67,
+  "build": 71,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b67/Gyra.ipa",
-  "notes": "iPhone : rejeu (3D et fiche du trajet) — la caméra suit le point pendant la lecture (recentrage ~2×/s avec glissement, MapKit abandonnait les animations trop rapprochées)",
-  "date": "2026-12-01T14:04:25Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b71/Gyra.ipa",
+  "notes": "Roues : InMotion V1 (V5, V8, V10, L6, L8, R1, Glide) et VESC sur iPhone et Android, protocole choisi dès la connexion (InMotion et Kingsong reconnues à leur nom), enregistrement diagnostic de 30 s envoyé à Gyrocare (Garage), tests de décodage",
+  "date": "2026-12-01T15:20:28Z"
 }
