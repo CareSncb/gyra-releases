@@ -1,6 +1,6 @@
 {
-  "build": 18,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-18/Gyra.apk",
-  "notes": "Android : tracés GPX importés gardés sur le téléphone (Mes tracés importés), import depuis Parcours par le même écran",
-  "date": "2026-12-01T08:45:55Z"
+  "build": 19,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-19/Gyra.apk",
+  "notes": "Android : lecture tolérante des tracés (GPX, TCX, KML, GeoJSON), testée sur un vrai GPX Komoot",
+  "date": "2026-12-01T09:00:55Z"
 }
