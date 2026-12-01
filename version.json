@@ -1,7 +1,7 @@
 {
-  "build": 60,
+  "build": 61,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b60/Gyra.ipa",
-  "notes": "iPhone : liste des membres sans chemin de clé sur tuple",
-  "date": "2026-12-01T09:28:02Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b61/Gyra.ipa",
+  "notes": "iPhone : carte centrée sur ta position (position iOS en cache, dernière position connue) au lieu de Bruxelles ; meneur du groupe (couronne, en tête de liste, suivre le meneur) ; Apple Watch : suivi du parcours, meneur, autonomie, température",
+  "date": "2026-12-01T09:31:39Z"
 }
