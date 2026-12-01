@@ -1,7 +1,7 @@
 {
-  "build": 83,
+  "build": 84,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b83/Gyra.ipa",
-  "notes": "Android : design copié de l'iPhone (fondations, barre d'onglets flottante, écran Rouler)\n\n- Theme.kt : couleurs exactes de l'iPhone, tous les rôles Material remplacés (plus de violet),\n  chiffres condensés, étiquettes à chasse fixe, panneaux en verre, boutons capsule, listes groupées,\n  interrupteur iOS, sélecteur segmenté, puces, tuiles d'icône.\n- Barre d'onglets flottante en verre avec icônes arrondies.\n- Écran Rouler et compteur repris de RideView.swift / SpeedGauge.swift.\n- Tous les textes iPhone disponibles sur Android (tools/android-strings.py).",
-  "date": "2026-12-01T23:01:09Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b84/Gyra.ipa",
+  "notes": "Vitesse libre : plus de limite de 25 km/h si la roue n'est pas bridée\n\n- Roue non bridée : aucune limite affichée ni envoyée ; compteur 0–60 km/h (ou plus) au lieu de 0–30.\n- Limite personnelle jusqu'à 80 km/h (iPhone et Android), alarme de vitesse jusqu'à 70.\n- Le bridage officiel avec certificat reste à 25 km/h.",
+  "date": "2026-12-01T23:24:32Z"
 }
