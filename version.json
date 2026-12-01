@@ -1,7 +1,7 @@
 {
-  "build": 55,
+  "build": 56,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b55/Gyra.ipa",
-  "notes": "iPhone : import d’un tour Komoot par son lien de partage (Parcours et création de sortie), sans fichier GPX",
-  "date": "2026-12-01T08:37:29Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b56/Gyra.ipa",
+  "notes": "GPX : un fichier ouvert avec Gyra s’affiche directement sur la carte (plus de fenêtre bloquée par une autre), bibliothèque « Mes tracés importés », enregistrer / faire une sortie depuis la carte ; retrait de l’import par lien Komoot (interface interne)",
+  "date": "2026-12-01T08:42:13Z"
 }
