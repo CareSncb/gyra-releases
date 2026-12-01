@@ -1,6 +1,6 @@
 {
-  "build": 13,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-13/Gyra.apk",
-  "notes": "Android : sauvegarde lisible en mode deflate brut (octet final), test croisé",
-  "date": "2026-11-30T20:55:02Z"
+  "build": 14,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-14/Gyra.apk",
+  "notes": "Android : dangers et sorties via le serveur (compte obligatoire, limites), administration et rôles, import GPX Komoot, balade suivie en direct",
+  "date": "2026-12-01T07:25:50Z"
 }
