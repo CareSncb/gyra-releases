@@ -1,6 +1,6 @@
 {
-  "build": 33,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-33/Gyra.apk",
-  "notes": "Inscription façon nouvelle : Continuer avec Google (iPhone et Android), e-mail, mot de passe avec œil, case 13 ans + conditions, nouveautés par e-mail facultatives, liens Conditions / Confidentialité (GitHub), suppression du compte sur Android ; serveur : e-mail, consentement, newsletter, vérification des jetons Google",
-  "date": "2026-12-01T18:03:34Z"
+  "build": 34,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-34/Gyra.apk",
+  "notes": "Détection de chute fiabilisée (iPhone et Android) : alerte seulement après un vrai roulage récent (4 s > 8 km/h, il y a < 2 s), confirmé par le GPS (roue soulevée qui tourne dans le vide ignorée), puis 3 s de confirmation (la roue ne repart pas) ; tests des scénarios",
+  "date": "2026-12-01T19:13:59Z"
 }
