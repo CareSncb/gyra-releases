@@ -1,7 +1,7 @@
 {
-  "build": 61,
+  "build": 62,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b61/Gyra.ipa",
-  "notes": "iPhone : carte centrée sur ta position (position iOS en cache, dernière position connue) au lieu de Bruxelles ; meneur du groupe (couronne, en tête de liste, suivre le meneur) ; Apple Watch : suivi du parcours, meneur, autonomie, température",
-  "date": "2026-12-01T09:31:39Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b62/Gyra.ipa",
+  "notes": "Android : carte plus nette (fond HD clair/sombre, pastilles à initiales, point bleu, recentrer, rotation, échelle), montre enrichie (parcours, meneur, alertes, température), meneur publié tout de suite, liste des parcours tolérante ; iPhone : son moteur retiré ; serveur : sortie sans point de RDV placée au départ de son tracé",
+  "date": "2026-12-01T12:12:33Z"
 }
