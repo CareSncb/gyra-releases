@@ -1,6 +1,6 @@
 {
-  "build": 37,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-37/Gyra.apk",
-  "notes": "Android : design copié de l'iPhone (fondations, barre d'onglets flottante, écran Rouler)\n\n- Theme.kt : couleurs exactes de l'iPhone, tous les rôles Material remplacés (plus de violet),\n  chiffres condensés, étiquettes à chasse fixe, panneaux en verre, boutons capsule, listes groupées,\n  interrupteur iOS, sélecteur segmenté, puces, tuiles d'icône.\n- Barre d'onglets flottante en verre avec icônes arrondies.\n- Écran Rouler et compteur repris de RideView.swift / SpeedGauge.swift.\n- Tous les textes iPhone disponibles sur Android (tools/android-strings.py).",
-  "date": "2026-12-01T23:00:07Z"
+  "build": 38,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-38/Gyra.apk",
+  "notes": "Android : carte sombre et en-tête iPhone, interrupteurs iOS, onglets du Club en puces",
+  "date": "2026-12-01T23:03:19Z"
 }
