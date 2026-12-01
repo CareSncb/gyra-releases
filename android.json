@@ -1,6 +1,6 @@
 {
-  "build": 29,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-29/Gyra.apk",
-  "notes": "Roues : InMotion V1 (V5, V8, V10, L6, L8, R1, Glide) et VESC sur iPhone et Android, protocole choisi dès la connexion (InMotion et Kingsong reconnues à leur nom), enregistrement diagnostic de 30 s envoyé à Gyrocare (Garage), tests de décodage",
-  "date": "2026-12-01T15:14:48Z"
+  "build": 30,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-30/Gyra.apk",
+  "notes": "Android : carte OpenStreetMap quand les services Google Play sont absents (consoles, Huawei, tablettes) — Google Maps restait vide avec un message d’erreur",
+  "date": "2026-12-01T16:53:56Z"
 }
