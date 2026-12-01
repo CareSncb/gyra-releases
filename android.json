@@ -1,6 +1,6 @@
 {
-  "build": 34,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-34/Gyra.apk",
-  "notes": "Détection de chute fiabilisée (iPhone et Android) : alerte seulement après un vrai roulage récent (4 s > 8 km/h, il y a < 2 s), confirmé par le GPS (roue soulevée qui tourne dans le vide ignorée), puis 3 s de confirmation (la roue ne repart pas) ; tests des scénarios",
-  "date": "2026-12-01T19:13:59Z"
+  "build": 35,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-35/Gyra.apk",
+  "notes": "Android : repères des endroits comme sur iPhone (carré coloré avec pictogramme et nom) ; parcours : catalogue des itinéraires balisés de Belgique (RAVeL, EuroVelo, routes nationales et régionales, VTT) avec recherche par nom et part revêtue, iPhone et Android ; outil de préparation du catalogue",
+  "date": "2026-12-01T19:42:45Z"
 }
