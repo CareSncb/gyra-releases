@@ -1,7 +1,7 @@
 {
-  "build": 80,
+  "build": 81,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b80/Gyra.ipa",
-  "notes": "Outil du catalogue : téléchargement Overpass par petits lots avec reprises",
-  "date": "2026-12-01T20:45:41Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b81/Gyra.ipa",
+  "notes": "Ajoute les skills swiftui-pro et android-development, et CLAUDE.md",
+  "date": "2026-12-01T22:36:58Z"
 }
