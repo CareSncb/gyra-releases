@@ -1,7 +1,7 @@
 {
-  "build": 52,
+  "build": 53,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b52/Gyra.ipa",
-  "notes": "iPhone : import GPX Komoot corrigé (fichiers .gpx acceptés, allègement), recherche dans la base de tracés, itinéraires OpenStreetMap, créateur d’itinéraire",
-  "date": "2026-12-01T08:03:35Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b53/Gyra.ipa",
+  "notes": "Import GPX Komoot corrigé (Android) ; base de tracés (recherche, près de moi, distance), itinéraires OpenStreetMap (liste puis tracé, serveur miroir), créateur d’itinéraire — iPhone et Android",
+  "date": "2026-12-01T08:13:01Z"
 }
