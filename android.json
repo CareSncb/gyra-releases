@@ -1,6 +1,6 @@
 {
-  "build": 14,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-14/Gyra.apk",
-  "notes": "Android : dangers et sorties via le serveur (compte obligatoire, limites), administration et rôles, import GPX Komoot, balade suivie en direct",
-  "date": "2026-12-01T07:25:50Z"
+  "build": 15,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-15/Gyra.apk",
+  "notes": "Android : klaxon retiré ; classement général (tout le monde) et classement des clubs par période et par tri",
+  "date": "2026-12-01T07:54:14Z"
 }
