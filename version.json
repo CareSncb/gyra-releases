@@ -1,7 +1,7 @@
 {
-  "build": 58,
+  "build": 59,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b58/Gyra.ipa",
-  "notes": "iPhone : fiche de chaque danger sur la carte (qui l’a signalé, date et heure, distance)",
-  "date": "2026-12-01T09:14:56Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b59/Gyra.ipa",
+  "notes": "iPhone : rejoindre une sortie en cours (retardataires), balade protégée par mot de passe, liste des membres du groupe sur la carte (distance, vitesse, batterie, itinéraire)",
+  "date": "2026-12-01T09:16:40Z"
 }
