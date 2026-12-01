@@ -1,6 +1,6 @@
 {
-  "build": 20,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-20/Gyra.apk",
-  "notes": "Android : fiche de chaque danger sur la carte (qui l’a signalé, date et heure, distance)",
-  "date": "2026-12-01T09:17:14Z"
+  "build": 21,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-21/Gyra.apk",
+  "notes": "Android : rejoindre une sortie en cours (retardataires), balade protégée par mot de passe, liste des membres du groupe sur la carte",
+  "date": "2026-12-01T09:21:51Z"
 }
