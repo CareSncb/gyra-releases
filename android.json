@@ -1,6 +1,6 @@
 {
-  "build": 24,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-24/Gyra.apk",
-  "notes": "Android : fond de carte OpenStreetMap (CARTO exige désormais une clé), mode sombre par inversion douce des couleurs",
-  "date": "2026-12-01T13:53:32Z"
+  "build": 25,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-25/Gyra.apk",
+  "notes": "Android : fond de carte Stadia « Alidade Smooth » clair/sombre en haute définition, cache 30 jours, retour automatique sur OpenStreetMap si le quota est épuisé",
+  "date": "2026-12-01T14:00:20Z"
 }
