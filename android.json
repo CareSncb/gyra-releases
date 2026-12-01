@@ -1,6 +1,6 @@
 {
-  "build": 15,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-15/Gyra.apk",
-  "notes": "Android : klaxon retiré ; classement général (tout le monde) et classement des clubs par période et par tri",
-  "date": "2026-12-01T07:54:14Z"
+  "build": 16,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-16/Gyra.apk",
+  "notes": "Import GPX Komoot corrigé (Android) ; base de tracés (recherche, près de moi, distance), itinéraires OpenStreetMap (liste puis tracé, serveur miroir), créateur d’itinéraire — iPhone et Android",
+  "date": "2026-12-01T08:16:02Z"
 }
