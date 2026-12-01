@@ -1,6 +1,6 @@
 {
-  "build": 38,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-38/Gyra.apk",
-  "notes": "Android : carte sombre et en-tête iPhone, interrupteurs iOS, onglets du Club en puces",
-  "date": "2026-12-01T23:03:19Z"
+  "build": 39,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-39/Gyra.apk",
+  "notes": "Vitesse libre : plus de limite de 25 km/h si la roue n'est pas bridée\n\n- Roue non bridée : aucune limite affichée ni envoyée ; compteur 0–60 km/h (ou plus) au lieu de 0–30.\n- Limite personnelle jusqu'à 80 km/h (iPhone et Android), alarme de vitesse jusqu'à 70.\n- Le bridage officiel avec certificat reste à 25 km/h.",
+  "date": "2026-12-01T23:20:49Z"
 }
