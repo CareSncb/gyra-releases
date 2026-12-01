@@ -1,7 +1,7 @@
 {
-  "build": 48,
+  "build": 50,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b48/Gyra.ipa",
-  "notes": "iPhone : closure explicite (album)",
-  "date": "2026-11-30T20:55:07Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b50/Gyra.ipa",
+  "notes": "iPhone : distance utilisable hors acteur principal (import GPX)",
+  "date": "2026-12-01T07:17:54Z"
 }
