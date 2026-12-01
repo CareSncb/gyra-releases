@@ -1,7 +1,7 @@
 {
-  "build": 77,
+  "build": 78,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b77/Gyra.ipa",
-  "notes": "iPhone : expressions simplifiées (compilation sur Mac Intel : vérification de types trop lente, cos ambigu)",
-  "date": "2026-12-01T18:58:59Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b78/Gyra.ipa",
+  "notes": "Détection de chute fiabilisée (iPhone et Android) : alerte seulement après un vrai roulage récent (4 s > 8 km/h, il y a < 2 s), confirmé par le GPS (roue soulevée qui tourne dans le vide ignorée), puis 3 s de confirmation (la roue ne repart pas) ; tests des scénarios",
+  "date": "2026-12-01T19:13:17Z"
 }
