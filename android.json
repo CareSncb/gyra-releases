@@ -1,6 +1,6 @@
 {
-  "build": 35,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-35/Gyra.apk",
-  "notes": "Android : repères des endroits comme sur iPhone (carré coloré avec pictogramme et nom) ; parcours : catalogue des itinéraires balisés de Belgique (RAVeL, EuroVelo, routes nationales et régionales, VTT) avec recherche par nom et part revêtue, iPhone et Android ; outil de préparation du catalogue",
-  "date": "2026-12-01T19:42:45Z"
+  "build": 36,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-36/Gyra.apk",
+  "notes": "Son : musique baissée seulement pendant la voix ; corrections de la relecture SwiftUI\n\n- AudioFocus (iPhone) et focus audio Android : atténuation des autres applis uniquement\n  pendant une annonce, un ami à l'intercom ou la sirène, puis volume rendu.\n- Base des trajets : mise de côté et recréation au lieu d'une base en mémoire silencieuse.\n- Écran police : luminosité rendue en quittant.\n- Liste du groupe identifiée par membre ; libellés VoiceOver.\n- Mot de passe MQTT dans le trousseau.",
+  "date": "2026-12-01T22:45:54Z"
 }
