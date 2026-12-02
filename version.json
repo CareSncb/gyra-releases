@@ -1,7 +1,7 @@
 {
-  "build": 86,
+  "build": 87,
   "version": "3.0",
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b86/Gyra.ipa",
-  "notes": "Carte : boîte noire et prises cliquables (date, suppression), trafic visible, bouton Signaler sur Android\n\n- iPhone : les triangles rouges étaient la boîte noire (chocs, coupures) : fiche avec date/heure et suppression.\n- iPhone : prises du club cliquables, suppression par les modérateurs.\n- iPhone : trafic affiché en plan normal (le plan atténué masquait la circulation).\n- Android : gros bouton Signaler comme l'iPhone ; trafic aussi sans services Google (couche trafic des images Google).",
-  "date": "2026-12-02T20:04:14Z"
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/b87/Gyra.ipa",
+  "notes": "Infos routières officielles sur la carte (Flandre, données ouvertes)\n\n- Serveur : /api/gyra/roadinfo lit le flux DATEX II du Verkeerscentrum Vlaanderen (CC BY 4.0),\n  convertit le Lambert 72 en GPS (vérifié), garde un repère par chantier, cache 5 min.\n- iPhone et Android : calque « Infos routières » (route fermée, voies réduites, travaux, feux\n  temporaires, accidents, bouchons) avec fiche début / fin / source.",
+  "date": "2026-12-02T20:37:31Z"
 }
