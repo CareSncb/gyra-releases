@@ -1,6 +1,6 @@
 {
-  "build": 39,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-39/Gyra.apk",
-  "notes": "Vitesse libre : plus de limite de 25 km/h si la roue n'est pas bridée\n\n- Roue non bridée : aucune limite affichée ni envoyée ; compteur 0–60 km/h (ou plus) au lieu de 0–30.\n- Limite personnelle jusqu'à 80 km/h (iPhone et Android), alarme de vitesse jusqu'à 70.\n- Le bridage officiel avec certificat reste à 25 km/h.",
-  "date": "2026-12-01T23:20:49Z"
+  "build": 40,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-40/Gyra.apk",
+  "notes": "Signalements façon Waze/Coyote, trafic, cellules Nosfet, coupure des annonces vocales\n\n- Types de signalement : contrôle et barrage de police, accident, bouchon, travaux, obstacle,\n  nid-de-poule ; durée de vie par type côté serveur ; « Toujours là » prolonge.\n- Alerte à l'approche : bip (toujours pour la police) + annonce vocale, seulement devant soi.\n- Trafic routier en direct sur la carte (iPhone, Android avec Google Maps).\n- iPhone : bouton Signaler sur la carte ; marqueurs en double (sans fiche) retirés ; dangers visibles par défaut.\n- Cellules : décodage des pages BMS Leaperkim/Nosfet (2 packs × 30, vérifié sur capture NF8550).\n- Annonces vocales : interrupteur effectif tout de suite, bouton haut-parleur sur l'écran Rouler.\n- Android : plan Google redemandé sans style si le style sombre est refusé.",
+  "date": "2026-12-02T19:42:44Z"
 }
