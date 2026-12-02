@@ -1,6 +1,6 @@
 {
-  "build": 40,
-  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-40/Gyra.apk",
-  "notes": "Signalements façon Waze/Coyote, trafic, cellules Nosfet, coupure des annonces vocales\n\n- Types de signalement : contrôle et barrage de police, accident, bouchon, travaux, obstacle,\n  nid-de-poule ; durée de vie par type côté serveur ; « Toujours là » prolonge.\n- Alerte à l'approche : bip (toujours pour la police) + annonce vocale, seulement devant soi.\n- Trafic routier en direct sur la carte (iPhone, Android avec Google Maps).\n- iPhone : bouton Signaler sur la carte ; marqueurs en double (sans fiche) retirés ; dangers visibles par défaut.\n- Cellules : décodage des pages BMS Leaperkim/Nosfet (2 packs × 30, vérifié sur capture NF8550).\n- Annonces vocales : interrupteur effectif tout de suite, bouton haut-parleur sur l'écran Rouler.\n- Android : plan Google redemandé sans style si le style sombre est refusé.",
-  "date": "2026-12-02T19:42:44Z"
+  "build": 41,
+  "url": "https://github.com/CareSncb/gyra-releases/releases/download/android-41/Gyra.apk",
+  "notes": "Carte : boîte noire et prises cliquables (date, suppression), trafic visible, bouton Signaler sur Android\n\n- iPhone : les triangles rouges étaient la boîte noire (chocs, coupures) : fiche avec date/heure et suppression.\n- iPhone : prises du club cliquables, suppression par les modérateurs.\n- iPhone : trafic affiché en plan normal (le plan atténué masquait la circulation).\n- Android : gros bouton Signaler comme l'iPhone ; trafic aussi sans services Google (couche trafic des images Google).",
+  "date": "2026-12-02T20:05:59Z"
 }
